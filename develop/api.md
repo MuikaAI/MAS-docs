@@ -139,7 +139,7 @@ class Executor:
 
 ## TopicManager — 话题管理
 
-`muika/core/topic_manager.py`
+`muika/core/topics/manager.py`
 
 ```python
 class TopicManager:
