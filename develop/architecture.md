@@ -24,7 +24,7 @@ Muika-After-Story 将 Core、传输和聊天平台适配分开。Core 不依赖 
 入口在线时，一个活动 Core 负责对话和行动，备用 Core 同步已有结果。
 各设备使用独立数据库；工具、任务目录和插件文件留在原设备。网络分区时，本地回退可能产生两段历史，重连后会保留两段经历。
 
-`core_main.py` 启动独立父进程，监督 Core 的重启与启动失败恢复。Launcher 管理实例安装、配置、模型和 Core / Bot 进程；它与 Core 的父进程监督分工不同。
+`core_main.py` 通过 `muika.runtime.supervisor` 启动独立父进程，监督 Core 的重启与启动失败恢复。Launcher 管理实例安装、配置、模型和 Core / Bot 进程；它与 Core 的父进程监督分工不同。
 
 ## 数据流
 
@@ -58,7 +58,7 @@ Core 是单一主人的陪伴核心。适配器过滤输入，IPC 保留连接�
 | `Gateway` / `CoreLink` / `SyncStore` | 协调活动设备，保存与同步真实活动，并映射各设备本地记录 |
 | `SelfChangeLedger` / `SelfChangeDispatcher` | 持久化内核和插件变更，合并事件并控制感知节奏 |
 | `Code Review Agent` | 根据行动权限和审查模式检查代码操作 |
-| `muika.ipc.supervisor` | 启动 Core 子进程，处理重启请求和自改后的启动失败恢复 |
+| `muika.runtime.supervisor` | 启动 Core 子进程，处理重启请求和自改后的启动失败恢复 |
 
 ## 事件循环
 

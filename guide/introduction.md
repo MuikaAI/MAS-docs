@@ -14,7 +14,8 @@
 Muika-After-Story/
 ├── muika/               # Core 核心——AI 逻辑、IPC、LLM、插件
 │   ├── core/            #   主人格、事件循环、记忆、行动 Agent 与自身变更感知
-│   ├── ipc/             #   WebSocket IPC、进程监督、Gateway 与设备同步
+│   ├── ipc/             #   WebSocket IPC、Gateway 与设备同步
+│   ├── runtime/         #   应用组装、进程监督与重启控制
 │   ├── plugin/          #   命令注册 + 工具装饰器 + 插件加载器
 │   ├── llm/             #   多模型适配层
 │   ├── builtin_plugins/ #   内置命令 (.help .model .debug ...)
