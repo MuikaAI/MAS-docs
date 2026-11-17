@@ -51,7 +51,7 @@ Core 是单一主人的陪伴核心。适配器过滤输入，IPC 保留连接�
 | `MuikaBrain` | 组装人格、持续状态、记忆与当前输入，生成回复 |
 | `Agent` / `AgentTasks` | 组装行动提示，保存任务与工具记录，处理继续、纠正、取消和恢复 |
 | `MemoryManager` | 保存原始素材、日记、事实版本、持续情绪及工作摘要 |
-| `MemoryReasoner` / `ReflectionAgent` | 检索相关记忆，调度每日整理与补做 |
+| `MemoryReasoner` / `ReflectionAgent` | 在 `core/memory/` 内管理日记模型，调度每日整理、补做和重试 |
 | `TopicManager` / `DigestAgent` | 选择主动话题，从 RSS 形成阅读笔记 |
 | `Executor` | 分段发送文本和资源 |
 | `CoreWsServer` | 认证适配器连接，转换 IPC 消息 |
