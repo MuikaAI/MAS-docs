@@ -18,6 +18,7 @@ Muika-After-Story/
 │   ├── runtime/         #   应用组装、进程监督与重启控制
 │   ├── plugin/          #   命令注册 + 工具装饰器 + 插件加载器
 │   ├── llm/             #   多模型适配层
+│   ├── sources/         #   共享信息源、RSS 解析与网页读取
 │   ├── builtin_plugins/ #   内置命令 (.help .model .debug ...)
 │   ├── builtin_templates/ # 包内默认人格与行动模板
 │   └── builtin_skills/  # 包内默认技能

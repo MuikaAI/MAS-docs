@@ -53,6 +53,7 @@ Core 是单一主人的陪伴核心。适配器过滤输入，IPC 保留连接�
 | `MemoryManager` | 保存原始素材、日记、事实版本、持续情绪及工作摘要 |
 | `MemoryReasoner` / `ReflectionAgent` | 在 `core/memory/` 内管理日记模型，调度每日整理、补做和重试 |
 | `TopicManager` / `DigestAgent` | 选择主动话题，从 RSS 形成阅读笔记 |
+| `muika.sources` | 提供共享的 RSS 模型、源目录与解析，以及网页获取和正文提取 |
 | `Executor` | 分段发送文本和资源 |
 | `CoreWsServer` | 认证适配器连接，转换 IPC 消息 |
 | `Gateway` / `CoreLink` / `SyncStore` | 协调活动设备，保存与同步真实活动，并映射各设备本地记录 |
