@@ -34,7 +34,11 @@ GATEWAY_URL=ws://127.0.0.1:8765/cores
 CORE_NODE_NAME=server
 CORE_PRIORITY=0
 LOCAL_FALLBACK=false
+# 可选。让服务器 Core 使用日常电脑的时区
+# PLAYER_TIMEZONE=Asia/Shanghai
 ```
+
+如果服务器和日常电脑的时区不同，在服务器的 `.env` 中将 `PLAYER_TIMEZONE` 设为电脑使用的时区。用途和默认值见[配置参考](/guide/configuration#对话行为)。
 
 在一个终端启动聊天入口：
 
@@ -158,7 +162,11 @@ CORE_FALLBACK_URLS=["ws://127.0.0.1:8765/ws"]
 ```dotenv
 MASTER_ID=你的主账号ID
 IPC_SECRET=与你电脑相同的连接密钥
+# 可选。让服务器 Core 使用日常电脑的时区
+# PLAYER_TIMEZONE=Asia/Shanghai
 ```
+
+修改已有部署的 `PLAYER_TIMEZONE` 后，使用启动时的 Compose 文件执行 `up -d --no-deps core`，让 Core 容器读取新配置。
 
 机器人的平台配置也写在 `.env` 中，按 [Bot 部署](/guide/bot-deployment)填写；OneBot 之外的适配器包用构建参数 `BOT_EXTRA_DEPENDENCIES` 追加。服务器上的 Bot 由 Compose 自动设置容器网络内的入口地址，无需手写 `CORE_WS_URL`。不需要聊天机器人时，用 `docker compose -f deploy/multi-device.compose.yml stop bot` 停止它。
 

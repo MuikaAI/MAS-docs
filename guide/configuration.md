@@ -72,6 +72,11 @@ Qwen 的生成行为过于保守——不会主动向用户表达占有欲、除
 |--------|------|--------|------|
 | `PERSONA_TEMPLATE` | `str` | `"Muika.md.jinja2"` | 默认人格模板文件名。加载自 `muika/builtin_templates/` 或自定义 `templates/` 目录。 |
 | `INPUT_TIMEOUT` | `int` | `0` | 输入等待超时（秒）。Bot 端用于合并用户在短时间内连续发送的多条消息，0 表示不合并。 |
+| `PLAYER_TIMEZONE` | IANA 时区名称 | Core 进程的本地时区 | 用于对话时间、问候、静默时段，以及未注明时区的新提醒。 |
+
+在项目根目录的 `.env` 中添加 `PLAYER_TIMEZONE=Asia/Shanghai`，即可使用中国标准时间。重启 Core 后生效。时区名称无效时，Core 会报告配置错误。
+
+带 `Z` 或 `+08:00` 等偏移量的提醒按所指定的时间触发。日记仍按 Core 进程的本地日期整理。
 
 ### 日记整理
 
